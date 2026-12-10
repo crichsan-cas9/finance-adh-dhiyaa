@@ -1,0 +1,1 @@
+export const CONFIG={APP_NAME:"Adh-Dhiyaa Finance",API_URL:import.meta.env.VITE_GAS_WEB_APP_URL||"",TIMEZONE:"Asia/Jakarta"};
